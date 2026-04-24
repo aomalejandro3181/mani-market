@@ -46,7 +46,7 @@ export default {
         'secondary-fixed': '#75ff68',
         'surface-tint': '#676000',
         'secondary-fixed-dim': '#4ce346',
-        'primary-container': '#ffee00',
+        'primary-container': '#F4C2C2',
         'inverse-on-surface': '#f1f1f1',
         'on-secondary-fixed-variant': '#005306',
         'surface': '#f9f9f9',

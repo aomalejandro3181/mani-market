@@ -47,8 +47,8 @@
       />
 
       <!-- Hero image -->
-      <img
-        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfMHdWuFz1dZXFRpKq73l0BG5UE6K2esr7HGtYj_a7_MYXWRQpSBVXYFcc-cqtNKu9VOaikUhMZp1uqEAhHeXwgYTJIuOckIcY-os7ac4VrvrOaUQyF4icpzCxDXPHuARa8ZpDqaI-3al8aFJZiG600PsuhtiCAJnUUydUes3H7hyRuV_jkcRo8j06qsmTiejtcEO6EIIHFl1Li95UR7RE5DlnySQIL5Gvzj3dYdsl6Ge0oANZvNjghb2SC4hi5rtRUeJjlqWmc88"
+      <NuxtImg
+        src="../public/images/reposteria.png"
         alt="Frutos secos premium – nueces y almendras sobre fondo amarillo"
         class="absolute inset-0 w-full h-full object-cover border-[4px] border-black -rotate-2 neobrutal-shadow-lg"
       />

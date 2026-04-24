@@ -20,11 +20,7 @@ function toggleMenu() {
     <!-- Brand -->
     <div class="flex items-center gap-4">
       <NuxtLink to="/" class="flex items-center gap-4">
-        <div
-          class="h-12 w-12 bg-primary-container border-2 border-black flex items-center justify-center font-display font-black text-2xl leading-none"
-        >
-          M
-        </div>
+        <NuxtImg src="../public/images/logo.png" alt="Mani Market" class="w-12 h-12" />
         <span class="text-2xl font-black italic uppercase tracking-tighter text-black font-h1 hidden sm:block">
           Mani Market
         </span>
