@@ -1,7 +1,6 @@
 <script setup lang="ts">
 const socialLinks = [
   { label: 'Instagram', href: '#', underline: true },
-  { label: 'Facebook', href: '#', underline: false },
   { label: 'WhatsApp', href: '#', underline: false },
 ]
 </script>
@@ -33,7 +32,7 @@ const socialLinks = [
 
     <!-- Location -->
     <div class="flex items-center gap-2">
-      <span class="font-label-bold text-label-bold text-black">Ubicación: Buenos Aires</span>
+      <span class="font-label-bold text-label-bold text-black">Ubicación: Caracas, Venezuela</span>
       <span class="material-symbols-outlined text-black text-xl">location_on</span>
     </div>
   </footer>
