@@ -25,7 +25,7 @@
           class="absolute -right-4 -bottom-4 w-32 h-32 hidden lg:block overflow-hidden border-[3px] border-black rotate-12 neobrutal-shadow"
         >
           <NuxtImg
-            src="../public/images/reposteria.png"
+            src="/images/reposteria.png"
             alt="Repostería"
             class="w-full h-full object-cover"
           />
@@ -55,7 +55,7 @@
         </p>
         <div class="w-full h-40 border-[3px] border-black mb-6 overflow-hidden">
           <NuxtImg
-            src="../public/images/frutos-secos.png"
+            src="/images/frutos-secos.png"
             alt="Golosinas"
             class="w-full h-full object-cover"
           />
@@ -86,7 +86,7 @@
           Nueces, almendras y mix energéticos seleccionados a mano.
         </p>
         <NuxtImg
-          src="../public/images/frutosSecosFondo.jpg"
+          src="/images/frutosSecosFondo.jpg"
           alt="Detalle de nueces y almendras doradas"
           class="w-full h-32 object-cover border-[2px] border-black"
         />

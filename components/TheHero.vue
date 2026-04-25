@@ -48,7 +48,7 @@
 
       <!-- Hero image -->
       <NuxtImg
-        src="../public/images/reposteria.png"
+        src="/images/reposteria.png"
         alt="Frutos secos premium – nueces y almendras sobre fondo amarillo"
         class="absolute inset-0 w-full h-full object-cover border-[4px] border-black -rotate-2 neobrutal-shadow-lg"
       />
